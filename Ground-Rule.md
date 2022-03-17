@@ -14,3 +14,7 @@ Welcome to the CRA2022 wiki!
 * 상수 - 대문자와 "_" 사용
 * 변수명 - Camel Casing
 * 기타 :  하나의 파일은 단 하나의 top-level 클래스를 가진다.
+
+# Development Setting
+* IntelliJ
+* Java11
