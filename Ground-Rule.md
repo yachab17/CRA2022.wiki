@@ -22,4 +22,4 @@ Welcome to the CRA2022 wiki!
 # Branch Rule
 * main branch
 * 개인별 branch
-** [feature] OOO 형식
+   * [feature] OOO 형식
