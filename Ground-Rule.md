@@ -18,3 +18,8 @@ Welcome to the CRA2022 wiki!
 # Development Setting
 * IntelliJ
 * Java11
+
+# Branch Rule
+* main branch
+* 개인별 branch
+** [feature] OOO 형식
