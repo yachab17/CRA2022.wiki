@@ -28,6 +28,7 @@ Welcome to the CRA2022 wiki!
 # Development Setting
 * IntelliJ
 * Java11
+* Gradle
 
 # Branch Rule
 * main branch
